@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>My First Page</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+  </head>
+  <body>
+    <h1>Hello, world!</h1>
+    <p>This is my first HTML page. 🌟</p>
+
+    <!-- Link to another page -->
+    <a href="https://example.com" target="_blank" rel="noopener">Visit example.com</a>
+
+    <!-- Image (use a local file or URL) -->
+    <img src="myphoto.jpg" alt="A description" width="300" />
+
+    <!-- Simple list -->
+    <ul>
+      <li>Learn tags</li>
+      <li>Add styles</li>
+      <li>Bring in JavaScript</li>
+    </ul>
+  </body>
+</html>
